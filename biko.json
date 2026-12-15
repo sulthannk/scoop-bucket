@@ -1,0 +1,21 @@
+{
+    "version": "0.0.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/SulthanNK/biko-releases/releases/download/v0.0.1/biko_0.0.1_windows_amd64.zip",
+            "bin": [
+                "biko.exe"
+            ],
+            "hash": "e29badbaa44045c74533d05f28ed67d238731e1de9efc4ffc8f03c36b1449c86"
+        },
+        "arm64": {
+            "url": "https://github.com/SulthanNK/biko-releases/releases/download/v0.0.1/biko_0.0.1_windows_arm64.zip",
+            "bin": [
+                "biko.exe"
+            ],
+            "hash": "4561cc896c22f681ac86233f1b6c301817decd085f44a253b52ce8331f788c24"
+        }
+    },
+    "homepage": "https://github.com/SulthanNK/biko-releases",
+    "description": "Local-first GitHub Actions runner for React Native \u0026 Expo"
+}
