@@ -1,21 +1,21 @@
 {
-    "version": "0.0.1",
+    "version": "0.0.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SulthanNK/biko-releases/releases/download/v0.0.1/biko_0.0.1_windows_amd64.zip",
+            "url": "https://github.com/sulthannk/biko-releases/releases/download/v0.0.2/biko_0.0.2_windows_amd64.zip",
             "bin": [
                 "biko.exe"
             ],
-            "hash": "e29badbaa44045c74533d05f28ed67d238731e1de9efc4ffc8f03c36b1449c86"
+            "hash": "9ccec7ef1220bda846cd1ef5e9413da1c4503a9d83ac04d076e991c902671854"
         },
         "arm64": {
-            "url": "https://github.com/SulthanNK/biko-releases/releases/download/v0.0.1/biko_0.0.1_windows_arm64.zip",
+            "url": "https://github.com/sulthannk/biko-releases/releases/download/v0.0.2/biko_0.0.2_windows_arm64.zip",
             "bin": [
                 "biko.exe"
             ],
-            "hash": "4561cc896c22f681ac86233f1b6c301817decd085f44a253b52ce8331f788c24"
+            "hash": "3745c5fe6975659d3d87f3d188edd200bc18124b1b53d100361b5939df174027"
         }
     },
-    "homepage": "https://github.com/SulthanNK/biko-releases",
+    "homepage": "https://biko-cli.vercel.app",
     "description": "Local-first GitHub Actions runner for React Native \u0026 Expo"
 }
